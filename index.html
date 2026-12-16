@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Hub — University Project Poster (36×48 in)</title>
+    <meta
+      name="description"
+      content="Campus Hub academic exhibition poster (36x48 in, 3:4, 300 DPI vector) — Integrated Design Project I (CSE 324 / CSE 308), Group 05, Green University of Bangladesh."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/campus-hub-mark.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar no-print">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img
+            src="./assets/campus-hub-mark.svg"
+            alt="Campus Hub Logo"
+            class="brand-logo"
+            width="38"
+            height="38"
+          />
+          <div class="brand-text">
+            <span class="brand-title">Campus Hub — Academic Poster</span>
+            <span class="brand-sub">Group 05 · Sec 242 D4 · Green University of Bangladesh</span>
+          </div>
+        </div>
+
+        <nav class="toolbar" aria-label="Poster viewer controls">
+          <div class="control-group" role="group" aria-label="Zoom controls">
+            <button type="button" id="btn-zoom-out" class="btn" title="Zoom Out (-)" aria-label="Zoom out">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                <line x1="8" y1="11" x2="14" y2="11" />
+              </svg>
+              <span class="btn-label-hide-sm">Out</span>
+            </button>
+
+            <select id="zoom-preset" class="zoom-select" aria-label="Zoom level preset">
+              <option value="fit" selected>Fit</option>
+              <option value="0.25">25%</option>
+              <option value="0.5">50%</option>
+              <option value="0.75">75%</option>
+              <option value="1">100%</option>
+              <option value="1.5">150%</option>
+              <option value="2">200%</option>
+              <option value="3">300%</option>
+            </select>
+
+            <span id="zoom-readout" class="zoom-readout" aria-live="polite">Fit</span>
+
+            <button type="button" id="btn-zoom-in" class="btn" title="Zoom In (+)" aria-label="Zoom in">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                <line x1="11" y1="8" x2="11" y2="14" />
+                <line x1="8" y1="11" x2="14" y2="11" />
+              </svg>
+              <span class="btn-label-hide-sm">In</span>
+            </button>
+
+            <button type="button" id="btn-fit" class="btn" title="Fit poster to viewport">
+              Fit
+            </button>
+          </div>
+
+          <button type="button" id="btn-fullscreen" class="btn btn-outline" title="Full-screen poster preview">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+            </svg>
+            <span>Full Screen</span>
+          </button>
+
+          <button type="button" id="btn-view-pdf" class="btn btn-outline" title="View Vector PDF in modal">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            <span>View PDF</span>
+          </button>
+
+          <a href="./poster.pdf" download="Campus_Hub_Poster_36x48.pdf" class="btn btn-primary" title="Download Print-Ready 36x48 Vector PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download PDF</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <!-- Project Metadata & Deliverables Sidebar -->
+      <aside class="info-panel no-print" aria-label="Project details and exports">
+        <span class="panel-badge">CSE 324 / CSE 308 · FALL 2026</span>
+        <div>
+          <h1 class="panel-heading">Campus Hub</h1>
+          <p class="panel-desc">
+            Integrated web-based university student &amp; campus services platform prototype uniting notices, events, clubs, lost &amp; found, study resources, jobs, portfolios, and digital requests under RBAC.
+          </p>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-card">
+            <div class="spec-label">Dimensions</div>
+            <div class="spec-val">36 in × 48 in</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Aspect Ratio</div>
+            <div class="spec-val">3 : 4 Portrait</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Print Target</div>
+            <div class="spec-val">300 DPI Vector</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">SDLC Winner</div>
+            <div class="spec-val">Spiral (36 pts)</div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="panel-subhead">Team Members (Group 05)</h2>
+          <ul class="team-list">
+            <li><span>Md. Shahria Khandaker Sohan</span><span class="team-id">242002135</span></li>
+            <li><span>Rubaia Akter Mim</span><span class="team-id">242002112</span></li>
+            <li><span>Khairul Islam</span><span class="team-id">242002118</span></li>
+          </ul>
+          <p class="panel-desc" style="margin-top: 0.45rem; font-size: 0.78rem;">
+            Course Teacher: <strong>Umme Habiba</strong>
+          </p>
+        </div>
+
+        <div class="deliverable-note">
+          <strong>Document Fidelity:</strong> Built strictly from the uploaded Proposal, SRS (Lab 1), SDLC Matrix, DFD (Lab 2), and Sequence Diagrams (Lab 4). Missing artifacts (UI screenshots, UML Use Case, Communication &amp; Class diagrams) are explicitly marked as placeholders.
+        </div>
+
+        <div>
+          <h2 class="panel-subhead">Export Files</h2>
+          <div class="export-stack">
+            <a href="./poster.pdf" download="Campus_Hub_Poster_36x48.pdf" class="btn btn-primary">Download Vector PDF (36×48 in)</a>
+            <a href="./poster.svg" download="Campus_Hub_Poster.svg" class="btn btn-outline">Download Scalable SVG</a>
+            <a href="./poster-preview.png" download="Campus_Hub_Poster_Preview.png" class="btn btn-outline">Download High-Res PNG</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Interactive Poster Stage -->
+      <section id="poster-stage" class="stage-wrapper" aria-label="Interactive poster viewer">
+        <div class="stage-status no-print">
+          <span>Vector SVG Preview · Drag to pan when zoomed · Ctrl + Wheel to zoom</span>
+          <span id="stage-dims">36 in × 48 in (3:4)</span>
+        </div>
+
+        <div id="stage-viewport" class="stage-viewport">
+          <div id="poster-frame" class="poster-frame">
+            <img
+              id="poster-svg-img"
+              src="./poster.svg"
+              alt="Campus Hub 36 by 48 inch academic project poster"
+              class="poster-svg-img"
+              draggable="false"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- PDF Viewer Modal -->
+    <div id="pdf-modal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div>
+            <h2 id="pdf-modal-title" class="modal-title">Campus Hub — Print-Ready Vector PDF (36 × 48 in)</h2>
+            <p class="modal-sub">Vector export generated from poster.svg at exact 3:4 portrait exhibition scale</p>
+          </div>
+          <div class="modal-actions">
+            <a href="./poster.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open in New Tab</a>
+            <a href="./poster.pdf" download="Campus_Hub_Poster_36x48.pdf" class="btn btn-primary">Download PDF</a>
+            <button type="button" id="btn-close-pdf" class="btn btn-outline" aria-label="Close PDF viewer">Close</button>
+          </div>
+        </div>
+        <div class="modal-body">
+          <iframe id="pdf-iframe" class="pdf-frame" title="Campus Hub Poster PDF Preview"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (() => {
+        const BASE_WIDTH_PX = 1080; // 30px per inch -> 36in x 48in = 1080 x 1440 at 100% screen baseline
+        const ASPECT_RATIO = 4 / 3;
+        const MIN_ZOOM = 0.2;
+        const MAX_ZOOM = 4.0;
+
+        const stageWrapper = document.getElementById("poster-stage");
+        const viewport = document.getElementById("stage-viewport");
+        const posterFrame = document.getElementById("poster-frame");
+        const zoomPreset = document.getElementById("zoom-preset");
+        const zoomReadout = document.getElementById("zoom-readout");
+        const btnZoomIn = document.getElementById("btn-zoom-in");
+        const btnZoomOut = document.getElementById("btn-zoom-out");
+        const btnFit = document.getElementById("btn-fit");
+        const btnFullscreen = document.getElementById("btn-fullscreen");
+        const btnViewPdf = document.getElementById("btn-view-pdf");
+        const btnClosePdf = document.getElementById("btn-close-pdf");
+        const pdfModal = document.getElementById("pdf-modal");
+        const pdfIframe = document.getElementById("pdf-iframe");
+
+        let currentZoom = 1;
+        let isFitMode = true;
+
+        function computeFitZoom() {
+          const pad = window.innerWidth < 680 ? 24 : 48;
+          const boxW = Math.min(viewport.clientWidth, stageWrapper.clientWidth);
+          const availW = Math.max(200, boxW - pad);
+          const availH = Math.max(260, viewport.clientHeight - pad);
+          const byWidth = availW / BASE_WIDTH_PX;
+          const byHeight = availH / (BASE_WIDTH_PX * ASPECT_RATIO);
+          return Math.max(MIN_ZOOM, Math.min(2.5, Math.min(byWidth, byHeight)));
+        }
+
+        function applyZoom(zoom, fitFlag = false) {
+          isFitMode = fitFlag;
+          currentZoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, zoom));
+          const widthPx = Math.round(BASE_WIDTH_PX * currentZoom);
+          const heightPx = Math.round(widthPx * ASPECT_RATIO);
+
+          posterFrame.style.width = widthPx + "px";
+          posterFrame.style.height = heightPx + "px";
+
+          const pct = Math.round(currentZoom * 100) + "%";
+          zoomReadout.textContent = isFitMode ? `Fit (${pct})` : pct;
+          if (isFitMode) {
+            zoomPreset.value = "fit";
+          } else {
+            const match = Array.from(zoomPreset.options).find(
+              (o) => o.value !== "fit" && Math.abs(parseFloat(o.value) - currentZoom) < 0.02
+            );
+            if (match) zoomPreset.value = match.value;
+          }
+        }
+
+        function fitToViewport() {
+          applyZoom(computeFitZoom(), true);
+        }
+
+        btnZoomIn.addEventListener("click", () => applyZoom(currentZoom + 0.2, false));
+        btnZoomOut.addEventListener("click", () => applyZoom(currentZoom - 0.2, false));
+        btnFit.addEventListener("click", fitToViewport);
+
+        zoomPreset.addEventListener("change", (e) => {
+          if (e.target.value === "fit") {
+            fitToViewport();
+          } else {
+            applyZoom(parseFloat(e.target.value), false);
+          }
+        });
+
+        // Ctrl + Wheel zoom
+        viewport.addEventListener(
+          "wheel",
+          (e) => {
+            if (e.ctrlKey || e.metaKey) {
+              e.preventDefault();
+              const delta = e.deltaY < 0 ? 0.15 : -0.15;
+              applyZoom(currentZoom + delta, false);
+            }
+          },
+          { passive: false }
+        );
+
+        // Drag to pan inside viewport
+        let panning = false;
+        let startX = 0;
+        let startY = 0;
+        let scrollLeft = 0;
+        let scrollTop = 0;
+
+        viewport.addEventListener("mousedown", (e) => {
+          if (e.button !== 0) return;
+          panning = true;
+          viewport.classList.add("is-panning");
+          startX = e.pageX - viewport.offsetLeft;
+          startY = e.pageY - viewport.offsetTop;
+          scrollLeft = viewport.scrollLeft;
+          scrollTop = viewport.scrollTop;
+        });
+
+        window.addEventListener("mouseup", () => {
+          panning = false;
+          viewport.classList.remove("is-panning");
+        });
+
+        viewport.addEventListener("mousemove", (e) => {
+          if (!panning) return;
+          e.preventDefault();
+          const x = e.pageX - viewport.offsetLeft;
+          const y = e.pageY - viewport.offsetTop;
+          viewport.scrollLeft = scrollLeft - (x - startX);
+          viewport.scrollTop = scrollTop - (y - startY);
+        });
+
+        // Fullscreen toggle
+        btnFullscreen.addEventListener("click", async () => {
+          try {
+            if (!document.fullscreenElement) {
+              await stageWrapper.requestFullscreen();
+            } else {
+              await document.exitFullscreen();
+            }
+          } catch (err) {
+            console.warn("Fullscreen unavailable:", err);
+          }
+        });
+
+        document.addEventListener("fullscreenchange", () => {
+          const isFs = Boolean(document.fullscreenElement);
+          btnFullscreen.querySelector("span").textContent = isFs ? "Exit Full Screen" : "Full Screen";
+          if (isFitMode) {
+            setTimeout(fitToViewport, 80);
+          }
+        });
+
+        // PDF Modal
+        function openPdfModal() {
+          if (!pdfIframe.src) {
+            pdfIframe.src = "./poster.pdf";
+          }
+          pdfModal.classList.remove("hidden");
+        }
+
+        function closePdfModal() {
+          pdfModal.classList.add("hidden");
+        }
+
+        btnViewPdf.addEventListener("click", openPdfModal);
+        btnClosePdf.addEventListener("click", closePdfModal);
+        pdfModal.addEventListener("click", (e) => {
+          if (e.target === pdfModal) closePdfModal();
+        });
+
+        // Keyboard shortcuts
+        window.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !pdfModal.classList.contains("hidden")) {
+            closePdfModal();
+          } else if (e.key === "+" || e.key === "=") {
+            applyZoom(currentZoom + 0.15, false);
+          } else if (e.key === "-") {
+            applyZoom(currentZoom - 0.15, false);
+          } else if (e.key === "0") {
+            fitToViewport();
+          }
+        });
+
+        window.addEventListener("resize", () => {
+          if (isFitMode) fitToViewport();
+        });
+
+        window.addEventListener("load", () => {
+          if (isFitMode) fitToViewport();
+        });
+
+        requestAnimationFrame(fitToViewport);
+      })();
+    </script>
+  </body>
+</html>

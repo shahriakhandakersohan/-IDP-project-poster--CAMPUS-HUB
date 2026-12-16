@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3600 4800" width="36in" height="48in" role="img" aria-label="Campus Hub Academic Project Poster">
+  <defs>
+    <style>
+      .sans { font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: "Consolas", "JetBrains Mono", "Courier New", monospace; }
+      .title-main { font-size: 112px; font-weight: 800; fill: #FFFFFF; letter-spacing: 2px; }
+      .title-sub { font-size: 36px; font-weight: 500; fill: #D1FAE5; }
+      .meta-pill { font-size: 23px; font-weight: 600; fill: #E2E8F0; }
+      .card-title { font-size: 33px; font-weight: 800; fill: #0B253A; letter-spacing: 0.4px; }
+      .card-kicker { font-size: 18px; font-weight: 700; fill: #0F6E4B; letter-spacing: 1.4px; }
+      .subhead { font-size: 24px; font-weight: 700; fill: #0B253A; }
+      .body { font-size: 22px; font-weight: 400; fill: #1E293B; }
+      .body-bold { font-size: 22px; font-weight: 700; fill: #0B253A; }
+      .small { font-size: 19px; font-weight: 400; fill: #334155; }
+      .small-bold { font-size: 19px; font-weight: 700; fill: #0F172A; }
+      .tiny { font-size: 17px; font-weight: 400; fill: #475569; }
+      .tbl-hdr { font-size: 19px; font-weight: 700; fill: #FFFFFF; }
+      .tbl-cell { font-size: 18px; font-weight: 500; fill: #1E293B; }
+      .tbl-cell-b { font-size: 18px; font-weight: 700; fill: #0B253A; }
+      .diag-title { font-size: 20px; font-weight: 700; fill: #0B253A; }
+      .diag-lbl { font-size: 17px; font-weight: 600; fill: #0F172A; }
+      .diag-sub { font-size: 15px; font-weight: 500; fill: #475569; }
+      .diag-msg { font-size: 15.5px; font-weight: 600; fill: #0B253A; }
+      .ph-badge { font-size: 18px; font-weight: 800; fill: #92400E; letter-spacing: 0.8px; }
+      .ph-text { font-size: 20px; font-weight: 600; fill: #78350F; }
+      .ref-text { font-size: 18.5px; font-weight: 400; fill: #1E293B; }
+    </style>
+
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B253A"/>
+      <stop offset="62%" stop-color="#0F4C5C"/>
+      <stop offset="100%" stop-color="#0F6E4B"/>
+    </linearGradient>
+
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B253A"/>
+      <stop offset="100%" stop-color="#0F6E4B"/>
+    </linearGradient>
+
+    <pattern id="subtleGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B253A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F6E4B"/>
+    </marker>
+    <marker id="arrowOpen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+
+    <filter id="cardShadow" x="-1%" y="-1%" width="102%" height="103%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0B253A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="3600" height="4800" fill="#EFF4F7"/>
+  <rect x="0" y="0" width="3600" height="4800" fill="url(#subtleGrid)"/>
+
+  <!-- Outer Exhibition Frame -->
+  <rect x="36" y="36" width="3528" height="4728" rx="18" fill="none" stroke="#0B253A" stroke-width="5"/>
+
+  <!-- ==================== HEADER ==================== -->
+  <!-- Left Header: Title + Poster Size -->
+  <rect x="60" y="60" width="2420" height="450" rx="16" fill="url(#headerGrad)" filter="url(#cardShadow)"/>
+  <rect x="60" y="60" width="16" height="450" rx="6" fill="#34D399"/>
+
+  <!-- Campus Hub Emblem -->
+  <g transform="translate(105, 118)">
+    <rect x="0" y="0" width="136" height="136" rx="26" fill="#FFFFFF" fill-opacity="0.12" stroke="#34D399" stroke-width="2.5"/>
+    <path d="M68 24 L108 43 L68 62 L28 43 Z" fill="#FFFFFF"/>
+    <path d="M39 51 V76 C39 87 52 95 68 95 C84 95 97 87 97 76 V51 L68 65 Z" fill="#A7F3D0"/>
+    <circle cx="104" cy="46" r="4.5" fill="#34D399"/>
+    <path d="M104 50 V73" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="68" cy="110" r="6" fill="#FFFFFF"/>
+    <path d="M44 110 H58 M78 110 H92" stroke="#34D399" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <text x="270" y="148" class="sans meta-pill" fill="#6EE7B7">GREEN UNIVERSITY OF BANGLADESH · DEPT. OF COMPUTER SCIENCE &amp; ENGINEERING (CSE)</text>
+  <text x="270" y="262" class="sans title-main">CAMPUS HUB</text>
+  <text x="270" y="318" class="sans title-sub">An Integrated Web-Based University Student &amp; Campus Services Platform</text>
+
+  <!-- Course Badges inside Title Block -->
+  <rect x="270" y="356" width="1540" height="58" rx="10" fill="#FFFFFF" fill-opacity="0.12" stroke="#99F6E4" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="296" y="393" class="sans meta-pill">Course: Integrated Design Project I (CSE 324 / CSE 308)   |   Semester: Fall 2026   |   Section: 242 D4   |   Group: 05</text>
+
+  <text x="270" y="458" class="sans" font-size="21" fill="#BAE6FD">Prototype Scope: Role-Based University Portal uniting Notices, Events, Clubs, Lost &amp; Found, Study Resources, Careers, Portfolios &amp; Services</text>
+
+  <!-- Poster Size Box (matching template top-center/right of title block) -->
+  <rect x="1970" y="98" width="475" height="236" rx="14" fill="#071A2B" fill-opacity="0.68" stroke="#34D399" stroke-width="2"/>
+  <text x="2207" y="142" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#6EE7B7" letter-spacing="1.4">POSTER DIMENSIONS</text>
+  <line x1="2010" y1="162" x2="2405" y2="162" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="2207" y="205" text-anchor="middle" class="sans" font-size="29" font-weight="700" fill="#FFFFFF">Width: 36 in  ×  Height: 48 in</text>
+  <text x="2207" y="250" text-anchor="middle" class="sans" font-size="24" font-weight="600" fill="#E2E8F0">Aspect Ratio: 3 : 4</text>
+  <text x="2207" y="294" text-anchor="middle" class="sans" font-size="21" font-weight="600" fill="#A7F3D0">Print Quality: 300 DPI · Vector PDF/SVG</text>
+
+  <!-- Right Header: Student Information -->
+  <rect x="2505" y="60" width="1035" height="450" rx="16" fill="#FFFFFF" stroke="#0B253A" stroke-width="2.5" filter="url(#cardShadow)"/>
+  <rect x="2505" y="60" width="1035" height="68" rx="14" fill="#0B253A"/>
+  <rect x="2505" y="108" width="1035" height="20" fill="#0B253A"/>
+  <text x="3022" y="106" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">STUDENT &amp; SUPERVISION INFO</text>
+
+  <!-- Student Rows -->
+  <rect x="2535" y="146" width="975" height="50" rx="8" fill="#F1F5F9"/>
+  <text x="2558" y="179" class="sans small-bold" fill="#0F6E4B">TEAM MEMBER</text>
+  <text x="3310" y="179" class="sans small-bold" fill="#0F6E4B">STUDENT ID</text>
+
+  <text x="2558" y="232" class="sans body-bold">1. Md. Shahria Khandaker Sohan</text>
+  <text x="3310" y="232" class="mono body-bold" fill="#0F6E4B">242002135</text>
+  <line x1="2545" y1="250" x2="3500" y2="250" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="2558" y="288" class="sans body-bold">2. Rubaia Akter Mim</text>
+  <text x="3310" y="288" class="mono body-bold" fill="#0F6E4B">242002112</text>
+  <line x1="2545" y1="306" x2="3500" y2="306" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <text x="2558" y="344" class="sans body-bold">3. Khairul Islam</text>
+  <text x="3310" y="344" class="mono body-bold" fill="#0F6E4B">242002118</text>
+  <line x1="2545" y1="364" x2="3500" y2="364" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Supervisor + Dept Info -->
+  <rect x="2535" y="382" width="975" height="106" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="2558" y="420" class="sans body-bold" fill="#065F46">Course Teacher: Umme Habiba</text>
+  <text x="2558" y="454" class="sans small" fill="#064E3B">Dept. of CSE · Faculty of Science &amp; Engineering · B.Sc. in CSE (Day)</text>
+  <text x="3280" y="420" class="sans small-bold" fill="#0F6E4B">Group 05 · Sec 242 D4</text>
+
+  <!-- ==================== LEFT COLUMN ==================== -->
+  <!-- 1. ABSTRACT -->
+  <rect x="60" y="535" width="1020" height="655" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="60" y="535" width="12" height="655" rx="4" fill="#0F6E4B"/>
+  <text x="98" y="576" class="sans card-kicker">SECTION 01 · OVERVIEW</text>
+  <text x="98" y="618" class="sans card-title">Abstract</text>
+  <line x1="98" y1="636" x2="1048" y2="636" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="98" y="676" class="sans body">
+    <tspan x="98" dy="0">Campus Hub is an integrated, responsive web-based platform prototype</tspan>
+    <tspan x="98" dy="32">designed to unify commonly used university information and student</tspan>
+    <tspan x="98" dy="32">services within a single structured digital environment at Green</tspan>
+    <tspan x="98" dy="32">University of Bangladesh. Currently, students rely on fragmented</tspan>
+    <tspan x="98" dy="32">websites, social media pages, messaging groups, and physical notice</tspan>
+    <tspan x="98" dy="32">boards, leading to wasted search effort and missed announcements.</tspan>
+  </text>
+  <text x="98" y="886" class="sans body">
+    <tspan x="98" dy="0">The platform consolidates official notices, campus events, clubs,</tspan>
+    <tspan x="98" dy="32">lost-and-found posts, study resources, jobs/internships, portfolio</tspan>
+    <tspan x="98" dy="32">creation, project showcases, moderated discussions, and trackable</tspan>
+    <tspan x="98" dy="32">non-financial service requests under strict Role-Based Access Control</tspan>
+    <tspan x="98" dy="32">(RBAC). Guided by ISO/IEC/IEEE 29148:2018 [1], OWASP security</tspan>
+    <tspan x="98" dy="32">standards [2]–[4], and a Spiral/incremental SDLC (scoring 36/44),</tspan>
+    <tspan x="98" dy="32">Campus Hub is modeled via multi-level DFDs and UML Sequence</tspan>
+    <tspan x="98" dy="32">Diagrams without replacing official institutional SIS or LMS records.</tspan>
+  </text>
+
+  <!-- 2. PROBLEM DOMAIN -->
+  <rect x="60" y="1215" width="1020" height="695" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="60" y="1215" width="12" height="695" rx="4" fill="#0B253A"/>
+  <text x="98" y="1256" class="sans card-kicker">SECTION 02 · CONTEXT</text>
+  <text x="98" y="1298" class="sans card-title">Problem Domain</text>
+  <line x1="98" y1="1316" x2="1048" y2="1316" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="98" y="1356" class="sans body">
+    <tspan x="98" dy="0">University students routinely navigate multiple disconnected channels</tspan>
+    <tspan x="98" dy="32">for academic announcements, event updates, club recruitment, study</tspan>
+    <tspan x="98" dy="32">materials, lost belongings, internships, and campus support.</tspan>
+  </text>
+
+  <rect x="98" y="1460" width="950" height="196" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="122" y="1498" class="sans subhead" fill="#0F6E4B">Key Challenges Identified (Proposal Sec. 1.2)</text>
+  <text x="122" y="1536" class="sans small">
+    <tspan x="122" dy="0">• Information Fragmentation: Scattered across social media, chats &amp; boards.</tspan>
+    <tspan x="122" dy="30">• Discovery &amp; Time Overhead: Extra effort to locate and verify updates.</tspan>
+    <tspan x="122" dy="30">• Maintenance Gaps: Unstructured content is hard to archive or search.</tspan>
+    <tspan x="122" dy="30">• Access Boundaries: Lack of role separation for official vs. student posts.</tspan>
+  </text>
+
+  <rect x="98" y="1676" width="950" height="205" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="122" y="1714" class="sans subhead" fill="#065F46">Core Problem Addressed</text>
+  <text x="122" y="1750" class="sans body">
+    <tspan x="122" dy="0">Absence of a single structured, role-moderated portal that organizes</tspan>
+    <tspan x="122" dy="32">student and campus activities while keeping official notices,</tspan>
+    <tspan x="122" dy="32">administrative actions, private student data (CVs/contacts), and</tspan>
+    <tspan x="122" dy="32">user-generated content protected under server-side permissions.</tspan>
+  </text>
+
+  <!-- 3. MOTIVATION & OBJECTIVES -->
+  <rect x="60" y="1935" width="1020" height="1015" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="60" y="1935" width="12" height="1015" rx="4" fill="#0F6E4B"/>
+  <text x="98" y="1976" class="sans card-kicker">SECTION 03 · PURPOSE &amp; GOALS</text>
+  <text x="98" y="2018" class="sans card-title">Motivation &amp; Objectives</text>
+  <line x1="98" y1="2036" x2="1048" y2="2036" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="98" y="2074" class="sans subhead">Motivation (Proposal Sec. 1.3)</text>
+  <text x="98" y="2110" class="sans body">
+    <tspan x="98" dy="0">Motivated by the need for a more convenient, organized campus life:</tspan>
+    <tspan x="98" dy="32">reducing search effort, increasing participation in clubs/events,</tspan>
+    <tspan x="98" dy="32">simplifying learning &amp; career discovery, structuring lost-and-found</tspan>
+    <tspan x="98" dy="32">and non-financial service requests, and gaining full-lifecycle software</tspan>
+    <tspan x="98" dy="32">engineering practice (SRS, UI/UX, DB, RBAC, testing &amp; deployment).</tspan>
+  </text>
+
+  <line x1="98" y1="2274" x2="1048" y2="2274" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="98" y="2314" class="sans subhead">Project Objectives (Proposal Sec. 1.4)</text>
+
+  <!-- 8 Objectives in clean pills -->
+  <g transform="translate(98, 2338)">
+    <rect x="0" y="0" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="31" r="14" fill="#0F6E4B"/><text x="26" y="37" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">1</text>
+    <text x="54" y="38" class="sans small">Develop a responsive web platform uniting selected student &amp; campus services.</text>
+
+    <rect x="0" y="72" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="103" r="14" fill="#0F6E4B"/><text x="26" y="109" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">2</text>
+    <text x="54" y="110" class="sans small">Provide registration, login, profile management &amp; role-based access control.</text>
+
+    <rect x="0" y="144" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="175" r="14" fill="#0F6E4B"/><text x="26" y="181" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">3</text>
+    <text x="54" y="182" class="sans small">Enable authorized publishing &amp; management of notices, events &amp; club info.</text>
+
+    <rect x="0" y="216" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="247" r="14" fill="#0F6E4B"/><text x="26" y="253" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">4</text>
+    <text x="54" y="254" class="sans small">Support lost-and-found posts, study resource sharing &amp; job/internship feeds.</text>
+
+    <rect x="0" y="288" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="319" r="14" fill="#0F6E4B"/><text x="26" y="325" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">5</text>
+    <text x="54" y="326" class="sans small">Provide shareable portfolio templates &amp; academic/personal project showcases.</text>
+
+    <rect x="0" y="360" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="391" r="14" fill="#0F6E4B"/><text x="26" y="397" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">6</text>
+    <text x="54" y="398" class="sans small">Enable moderated discussions &amp; digital service requests with status tracking.</text>
+
+    <rect x="0" y="432" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="463" r="14" fill="#0F6E4B"/><text x="26" y="469" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">7</text>
+    <text x="54" y="470" class="sans small">Deliver global search, notifications &amp; role-specific dashboards for fast access.</text>
+
+    <rect x="0" y="504" width="950" height="62" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+    <circle cx="26" cy="535" r="14" fill="#0F6E4B"/><text x="26" y="541" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFF">8</text>
+    <text x="54" y="542" class="sans small">Apply security, privacy, input validation, usability &amp; systematic testing.</text>
+  </g>
+
+  <!-- 4. LITERATURE REVIEW (TABLE) -->
+  <rect x="60" y="2975" width="1020" height="1165" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="60" y="2975" width="12" height="1165" rx="4" fill="#0B253A"/>
+  <text x="98" y="3016" class="sans card-kicker">SECTION 04 · STANDARDS &amp; RELATED SYSTEMS</text>
+  <text x="98" y="3058" class="sans card-title">Literature Review (Table)</text>
+  <line x1="98" y1="3076" x2="1048" y2="3076" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="98" y="3114" class="sans small">
+    <tspan x="98" dy="0">Summary of standards, security guidelines, and platform models reviewed in</tspan>
+    <tspan x="98" dy="26">Proposal Ch. 2 to guide requirements, access control, and verification:</tspan>
+  </text>
+
+  <!-- Table Header -->
+  <g transform="translate(94, 3165)">
+    <rect x="0" y="0" width="956" height="58" rx="8" fill="#0B253A"/>
+    <text x="16" y="36" class="sans tbl-hdr">Standard / Source</text>
+    <text x="255" y="36" class="sans tbl-hdr">Focus Area</text>
+    <text x="490" y="36" class="sans tbl-hdr">Key Guidance / Gap</text>
+    <text x="745" y="36" class="sans tbl-hdr">Campus Hub Role</text>
+
+    <!-- Row 1 -->
+    <rect x="0" y="62" width="956" height="175" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="96" class="sans tbl-cell-b">
+      <tspan x="14" dy="0">ISO/IEC/IEEE</tspan>
+      <tspan x="14" dy="24">29148:2018 [1]</tspan>
+    </text>
+    <text x="255" y="96" class="sans tbl-cell">
+      <tspan x="255" dy="0">Requirements</tspan>
+      <tspan x="255" dy="24">Engineering &amp;</tspan>
+      <tspan x="255" dy="24">SRS Lifecycle</tspan>
+    </text>
+    <text x="490" y="96" class="sans tbl-cell">
+      <tspan x="490" dy="0">Clear stakeholder needs,</tspan>
+      <tspan x="490" dy="24">functional &amp; quality</tspan>
+      <tspan x="490" dy="24">criteria, acceptance rules</tspan>
+    </text>
+    <text x="745" y="96" class="sans tbl-cell">
+      <tspan x="745" dy="0">Structures 13 SRS</tspan>
+      <tspan x="745" dy="24">modules &amp; 7 NFR</tspan>
+      <tspan x="745" dy="24">categories [5]</tspan>
+    </text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="237" width="956" height="185" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="271" class="sans tbl-cell-b">
+      <tspan x="14" dy="0">OWASP Cheat</tspan>
+      <tspan x="14" dy="24">Sheets [2]–[4]</tspan>
+    </text>
+    <text x="255" y="271" class="sans tbl-cell">
+      <tspan x="255" dy="0">Passwords, Auth</tspan>
+      <tspan x="255" dy="24">&amp; Secure File</tspan>
+      <tspan x="255" dy="24">Uploads</tspan>
+    </text>
+    <text x="490" y="271" class="sans tbl-cell">
+      <tspan x="490" dy="0">Adaptive hashing, safe</tspan>
+      <tspan x="490" dy="24">sessions, type/size</tspan>
+      <tspan x="490" dy="24">checks, non-exec storage</tspan>
+    </text>
+    <text x="745" y="271" class="sans tbl-cell">
+      <tspan x="745" dy="0">Protects login,</tspan>
+      <tspan x="745" dy="24">CVs &amp; uploaded</tspan>
+      <tspan x="745" dy="24">images/PDFs</tspan>
+    </text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="422" width="956" height="175" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="456" class="sans tbl-cell-b">
+      <tspan x="14" dy="0">Role-Based</tspan>
+      <tspan x="14" dy="24">Access Control</tspan>
+    </text>
+    <text x="255" y="456" class="sans tbl-cell">
+      <tspan x="255" dy="0">Multi-Role</tspan>
+      <tspan x="255" dy="24">Authorization</tspan>
+    </text>
+    <text x="490" y="456" class="sans tbl-cell">
+      <tspan x="490" dy="0">Server-enforced least</tspan>
+      <tspan x="490" dy="24">privilege; prevents</tspan>
+      <tspan x="490" dy="24">UI-only bypasses</tspan>
+    </text>
+    <text x="745" y="456" class="sans tbl-cell">
+      <tspan x="745" dy="0">Separates Student,</tspan>
+      <tspan x="745" dy="24">Organizer, Admin</tspan>
+      <tspan x="745" dy="24">&amp; Super Admin</tspan>
+    </text>
+
+    <!-- Row 4 -->
+    <rect x="0" y="597" width="956" height="195" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="631" class="sans tbl-cell-b">
+      <tspan x="14" dy="0">Existing Univ.</tspan>
+      <tspan x="14" dy="24">Portals &amp; LMS</tspan>
+    </text>
+    <text x="255" y="631" class="sans tbl-cell">
+      <tspan x="255" dy="0">Institutional</tspan>
+      <tspan x="255" dy="24">Web Systems</tspan>
+    </text>
+    <text x="490" y="631" class="sans tbl-cell">
+      <tspan x="490" dy="0">Narrow institutional</tspan>
+      <tspan x="490" dy="24">scope; lacks unified</tspan>
+      <tspan x="490" dy="24">student-life tooling</tspan>
+    </text>
+    <text x="745" y="631" class="sans tbl-cell">
+      <tspan x="745" dy="0">Broader student-</tspan>
+      <tspan x="745" dy="24">facing prototype;</tspan>
+      <tspan x="745" dy="24">no official DB edit</tspan>
+    </text>
+
+    <!-- Vertical Column Dividers -->
+    <line x1="242" y1="62" x2="242" y2="792" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="476" y1="62" x2="476" y2="792" stroke="#CBD5E1" stroke-width="1.2"/>
+    <line x1="730" y1="62" x2="730" y2="792" stroke="#CBD5E1" stroke-width="1.2"/>
+  </g>
+
+  <rect x="94" y="3980" width="956" height="128" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+  <text x="116" y="4016" class="sans small-bold" fill="#92400E">Empirical Literature Scope Note (Proposal Ch. 2):</text>
+  <text x="116" y="4048" class="sans tiny" fill="#78350F">
+    <tspan x="116" dy="0">Reviewed standards guide Campus Hub's planned design &amp; verification; external</tspan>
+    <tspan x="116" dy="25">benchmark papers/datasets are not cited beyond [1]–[5] (no fabricated metrics).</tspan>
+  </text>
+
+  <!-- ==================== RIGHT MAIN SECTION: METHODOLOGY ==================== -->
+  <!-- Methodology Banner -->
+  <rect x="1110" y="535" width="2430" height="66" rx="12" fill="url(#bannerGrad)" filter="url(#cardShadow)"/>
+  <text x="1142" y="578" class="sans" font-size="31" font-weight="800" fill="#FFFFFF" letter-spacing="1.8">METHODOLOGY</text>
+  <text x="3508" y="577" text-anchor="end" class="sans" font-size="21" font-weight="500" fill="#A7F3D0">System Architecture · UI/UX Prototype · SRS · SDLC Matrix · UML Modeling · Multi-Level DFD</text>
+
+  <!-- LARGE PROTOTYPE DESIGN (UI/UX DESIGN) + ARCHITECTURE -->
+  <rect x="1110" y="618" width="2430" height="1075" rx="14" fill="#FFFFFF" stroke="#0B253A" stroke-width="2.2" filter="url(#cardShadow)"/>
+  <text x="1144" y="660" class="sans card-kicker">PROPOSED ARCHITECTURE &amp; INTERFACE BLUEPRINT</text>
+  <text x="1144" y="702" class="sans card-title">Prototype Design (UI/UX Design) &amp; System Architecture</text>
+  <line x1="1144" y1="720" x2="3506" y2="720" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Left Half: Vector Redraw of Proposal Figure 1 (High-Level Architecture) -->
+  <rect x="1144" y="742" width="1105" height="922" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.8"/>
+  <text x="1696" y="782" text-anchor="middle" class="sans subhead">Fig. 1: Proposed High-Level System Architecture (Proposal Sec. 3.1)</text>
+
+  <!-- Actors Row -->
+  <g transform="translate(1174, 814)">
+    <rect x="0" y="0" width="248" height="94" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+    <text x="124" y="42" text-anchor="middle" class="sans diag-lbl">Students /</text>
+    <text x="124" y="68" text-anchor="middle" class="sans diag-lbl">Organizers</text>
+
+    <rect x="266" y="0" width="248" height="94" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+    <text x="390" y="54" text-anchor="middle" class="sans diag-lbl">University Admin</text>
+
+    <rect x="532" y="0" width="248" height="94" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+    <text x="656" y="54" text-anchor="middle" class="sans diag-lbl">Super Admin</text>
+
+    <rect x="798" y="0" width="248" height="94" rx="12" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+    <text x="922" y="54" text-anchor="middle" class="sans diag-lbl">Public Visitors</text>
+
+    <!-- Arrows down to Web UI -->
+    <line x1="124" y1="94" x2="290" y2="165" stroke="#0B253A" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+    <line x1="390" y1="94" x2="430" y2="165" stroke="#0B253A" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+    <line x1="656" y1="94" x2="616" y2="165" stroke="#0B253A" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+    <line x1="922" y1="94" x2="756" y2="165" stroke="#0B253A" stroke-width="2.5" marker-end="url(#arrowDark)"/>
+
+    <!-- Responsive Web Interface -->
+    <rect x="118" y="168" width="810" height="114" rx="14" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2.8"/>
+    <text x="523" y="216" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="#065F46">Responsive Web Interface</text>
+    <text x="523" y="252" text-anchor="middle" class="sans small" fill="#047857">Proposed Tech: React + Tailwind CSS · Desktop &amp; Mobile (360–1440px)</text>
+
+    <!-- HTTPS Arrow down -->
+    <line x1="523" y1="282" x2="523" y2="348" stroke="#0F6E4B" stroke-width="3" marker-end="url(#arrowGreen)"/>
+    <rect x="438" y="297" width="170" height="32" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="523" y="319" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0F6E4B">HTTPS / JSON</text>
+
+    <!-- Bottom Tier -->
+    <rect x="0" y="352" width="275" height="136" rx="12" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.2"/>
+    <text x="137" y="396" text-anchor="middle" class="sans diag-lbl" fill="#1E3A8A">Application Database</text>
+    <text x="137" y="426" text-anchor="middle" class="sans diag-sub">PostgreSQL or MongoDB</text>
+    <text x="137" y="452" text-anchor="middle" class="sans diag-sub">(Selection Pending)</text>
+
+    <rect x="315" y="352" width="416" height="136" rx="12" fill="#0B253A"/>
+    <text x="523" y="400" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#FFFFFF">Backend API + RBAC</text>
+    <text x="523" y="432" text-anchor="middle" class="sans" font-size="17" fill="#A7F3D0">Node.js + Express · Validation</text>
+    <text x="523" y="460" text-anchor="middle" class="sans" font-size="17" fill="#CBD5E1">Server-Side Role Permissions</text>
+
+    <rect x="771" y="352" width="275" height="136" rx="12" fill="#F0FDF4" stroke="#15803D" stroke-width="2.2"/>
+    <text x="908" y="396" text-anchor="middle" class="sans diag-lbl" fill="#14532D">Controlled Storage</text>
+    <text x="908" y="426" text-anchor="middle" class="sans diag-sub">Object Storage (Media/CV)</text>
+    <text x="908" y="452" text-anchor="middle" class="sans diag-sub">&amp; Optional Email Alerts</text>
+
+    <!-- Bi-directional Arrows -->
+    <line x1="275" y1="420" x2="315" y2="420" stroke="#0B253A" stroke-width="2.5" marker-end="url(#arrowDark)" marker-start="url(#arrowDark)"/>
+    <line x1="731" y1="420" x2="771" y2="420" stroke="#0B253A" stroke-width="2.5" marker-end="url(#arrowDark)" marker-start="url(#arrowDark)"/>
+  </g>
+
+  <!-- Testing Strategy Summary Bar inside Architecture Panel -->
+  <rect x="1174" y="1330" width="1046" height="248" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1198" y="1368" class="sans subhead" fill="#0B253A">Planned Verification &amp; Testing Suite (Proposal Sec. 3.4)</text>
+  <text x="1198" y="1404" class="sans small">
+    <tspan x="1198" dy="0">• Unit &amp; Integration Testing: Input validation, RBAC checks, event capacity, API–DB–storage flows.</tspan>
+    <tspan x="1198" dy="30">• System &amp; Security Testing: End-to-end sign-in, notice approval, unsafe upload &amp; bypass checks.</tspan>
+    <tspan x="1198" dy="30">• Usability &amp; Performance Testing: Student task walkthroughs &amp; seeded 50-user concurrency tests.</tspan>
+  </text>
+  <text x="1198" y="1518" class="sans tiny" fill="#475569">Proposed Stack (Proposal Sec. 3.3): React + Tailwind CSS | Node.js + Express | PostgreSQL or MongoDB | Controlled Object Storage</text>
+  <text x="1198" y="1552" class="sans tiny" fill="#0F6E4B" font-weight="700">Status: Represents planned architecture (Proposal Fig. 1), not an already deployed production system.</text>
+
+  <!-- Right Half: UI/UX Prototype Placeholder (Clean Blueprint Wireframe, Zero Fabricated Screenshots) -->
+  <rect x="2275" y="742" width="1231" height="922" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2" stroke-dasharray="10 7"/>
+  <rect x="2305" y="764" width="675" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="2324" y="792" class="sans ph-badge">UI/UX SCREENSHOT PLACEHOLDER — PENDING IMPLEMENTATION PHASE</text>
+  <text x="3476" y="792" text-anchor="end" class="sans tiny" fill="#92400E">Ref: SRS Sec. 3 &amp; 4.1</text>
+
+  <!-- Wireframe Blueprint Browser Window -->
+  <g transform="translate(2305, 826)">
+    <rect x="0" y="0" width="1171" height="712" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+    <!-- Browser Topbar -->
+    <rect x="0" y="0" width="1171" height="50" rx="12" fill="#E2E8F0"/>
+    <rect x="0" y="34" width="1171" height="16" fill="#E2E8F0"/>
+    <circle cx="28" cy="25" r="8" fill="#94A3B8"/><circle cx="54" cy="25" r="8" fill="#94A3B8"/><circle cx="80" cy="25" r="8" fill="#94A3B8"/>
+    <rect x="130" y="11" width="620" height="28" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="148" y="31" class="mono tiny" fill="#64748B">https://campus-hub.prototype / dashboard [Wireframe Placeholder]</text>
+
+    <!-- App Navbar Placeholder -->
+    <rect x="22" y="68" width="1127" height="56" rx="8" fill="#0B253A" fill-opacity="0.08" stroke="#94A3B8" stroke-dasharray="6 4"/>
+    <text x="44" y="103" class="sans small-bold" fill="#334155">Campus Hub Nav Bar</text>
+    <text x="330" y="103" class="sans tiny" fill="#475569">[Notices]   [Events]   [Clubs]   [Lost &amp; Found]   [Resources]   [Jobs]   [Portfolios]   [Services]</text>
+
+    <!-- Sidebar + Main Wireframe -->
+    <rect x="22" y="140" width="250" height="546" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="6 4"/>
+    <text x="44" y="176" class="sans small-bold" fill="#334155">Role-Based Sidebar</text>
+    <text x="44" y="210" class="sans tiny">• Student / Organizer</text>
+    <text x="44" y="238" class="sans tiny">• University Admin</text>
+    <text x="44" y="266" class="sans tiny">• Super Admin</text>
+    <text x="44" y="294" class="sans tiny">• Public Visitor</text>
+    <rect x="40" y="330" width="214" height="72" rx="6" fill="#E2E8F0" fill-opacity="0.5"/>
+    <text x="147" y="372" text-anchor="middle" class="sans tiny">Search &amp; Filters</text>
+    <rect x="40" y="420" width="214" height="72" rx="6" fill="#E2E8F0" fill-opacity="0.5"/>
+    <text x="147" y="462" text-anchor="middle" class="sans tiny">Notification Bell</text>
+    <rect x="40" y="510" width="214" height="146" rx="6" fill="#FEF3C7" fill-opacity="0.6" stroke="#F59E0B" stroke-dasharray="4 3"/>
+    <text x="147" y="576" text-anchor="middle" class="sans tiny" fill="#92400E">Final UI Screenshots</text>
+    <text x="147" y="602" text-anchor="middle" class="sans tiny" fill="#92400E">To Be Inserted Here</text>
+
+    <!-- Main Wireframe Cards -->
+    <rect x="292" y="140" width="415" height="260" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="6 4"/>
+    <text x="500" y="180" text-anchor="middle" class="sans small-bold" fill="#334155">University Notices &amp; Events Slot</text>
+    <text x="500" y="220" text-anchor="middle" class="sans tiny">• Categorized Official Notice Feed</text>
+    <text x="500" y="248" text-anchor="middle" class="sans tiny">• Event Registration &amp; Capacity</text>
+    <text x="500" y="276" text-anchor="middle" class="sans tiny">• Deadline &amp; Duplicate Guards</text>
+    <text x="500" y="346" text-anchor="middle" class="sans ph-text" font-size="18">[ UI Mockup / Screenshot Slot 1 ]</text>
+
+    <rect x="727" y="140" width="422" height="260" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="6 4"/>
+    <text x="938" y="180" text-anchor="middle" class="sans small-bold" fill="#334155">Clubs &amp; Lost-and-Found Slot</text>
+    <text x="938" y="220" text-anchor="middle" class="sans tiny">• Club Directory &amp; Applications</text>
+    <text x="938" y="248" text-anchor="middle" class="sans tiny">• Lost/Found Item Photo Posts</text>
+    <text x="938" y="276" text-anchor="middle" class="sans tiny">• Safe Owner Contact Workflow</text>
+    <text x="938" y="346" text-anchor="middle" class="sans ph-text" font-size="18">[ UI Mockup / Screenshot Slot 2 ]</text>
+
+    <rect x="292" y="420" width="415" height="266" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="6 4"/>
+    <text x="500" y="460" text-anchor="middle" class="sans small-bold" fill="#334155">Resources, Jobs &amp; Portfolios Slot</text>
+    <text x="500" y="500" text-anchor="middle" class="sans tiny">• Course-Wise Study Materials</text>
+    <text x="500" y="528" text-anchor="middle" class="sans tiny">• Job/Internship Filter &amp; Tracker</text>
+    <text x="500" y="556" text-anchor="middle" class="sans tiny">• Portfolio Maker &amp; Showcase</text>
+    <text x="500" y="630" text-anchor="middle" class="sans ph-text" font-size="18">[ UI Mockup / Screenshot Slot 3 ]</text>
+
+    <rect x="727" y="420" width="422" height="266" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="6 4"/>
+    <text x="938" y="460" text-anchor="middle" class="sans small-bold" fill="#334155">Community &amp; Service Requests Slot</text>
+    <text x="938" y="500" text-anchor="middle" class="sans tiny">• Moderated Campus Discussions</text>
+    <text x="938" y="528" text-anchor="middle" class="sans tiny">• Non-Financial Request Form</text>
+    <text x="938" y="556" text-anchor="middle" class="sans tiny">• Reference ID Status Tracking</text>
+    <text x="938" y="630" text-anchor="middle" class="sans ph-text" font-size="18">[ UI Mockup / Screenshot Slot 4 ]</text>
+  </g>
+  <text x="2305" y="1584" class="sans tiny" fill="#78350F">
+    <tspan x="2305" dy="0">Note: No rendered UI screenshots were present in the uploaded documents. This wireframe faithfully</tspan>
+    <tspan x="2305" dy="25">maps the 13 SRS modules (Lab Report 1) and responsive layout (360–1440px) as a transparent placeholder.</tspan>
+  </text>
+
+  <!-- ==================== METHODOLOGY GRID: 6 SUB-CARDS ==================== -->
+  <!-- ROW 1 LEFT: SRS -->
+  <rect x="1110" y="1718" width="1200" height="775" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="1110" y="1718" width="1200" height="58" rx="12" fill="#0B253A"/>
+  <rect x="1110" y="1756" width="1200" height="20" fill="#0B253A"/>
+  <text x="1140" y="1757" class="sans" font-size="26" font-weight="800" fill="#FFFFFF">SRS — Software Requirements Specification</text>
+  <text x="2284" y="1756" text-anchor="end" class="sans" font-size="17" fill="#A7F3D0">Lab Report 01 (CSE 308)</text>
+
+  <text x="1140" y="1814" class="sans subhead" fill="#0F6E4B">Functional Modules (13 Core Areas · SRS Sec. 3.1–3.13)</text>
+  <text x="1140" y="1848" class="sans small">
+    <tspan x="1140" dy="0">• Access &amp; Content: Account/RBAC (3.1), University Notices (3.2), Campus Events</tspan>
+    <tspan x="1140" dy="26">  with duplicate/capacity checks (3.3), Clubs &amp; Membership (3.4), Lost &amp; Found (3.5).</tspan>
+    <tspan x="1140" dy="28">• Academic &amp; Career: Study Resources (3.6), Jobs &amp; Internships (3.7), Portfolio</tspan>
+    <tspan x="1140" dy="26">  Maker with shareable URL (3.8), Project Showcase with repo/demo tags (3.9).</tspan>
+    <tspan x="1140" dy="28">• Community &amp; Admin: Moderated Discussions (3.10), Digital Service Requests</tspan>
+    <tspan x="1140" dy="26">  (3.11), Search/Notifications/Dashboard (3.12), Administration &amp; Audit Logs (3.13).</tspan>
+  </text>
+
+  <line x1="1140" y1="2024" x2="2280" y2="2024" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="1140" y="2060" class="sans subhead" fill="#0B253A">Non-Functional Requirements &amp; Constraints (SRS Sec. 2.5 &amp; 5)</text>
+
+  <g transform="translate(1140, 2082)">
+    <rect x="0" y="0" width="555" height="175" rx="10" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+    <text x="18" y="34" class="sans small-bold" fill="#065F46">Performance &amp; Reliability (Sec. 5.1, 5.3)</text>
+    <text x="18" y="64" class="sans tiny">
+      <tspan x="18" dy="0">• 95% of API/page requests &lt;= 3s (50 users)</tspan>
+      <tspan x="18" dy="26">• Search results &lt;= 2s; loader shown &gt; 500ms</tspan>
+      <tspan x="18" dy="26">• &gt;= 95 / 100 core test transactions pass</tspan>
+      <tspan x="18" dy="26">• Backup/recovery &amp; duplicate prevention</tspan>
+    </text>
+
+    <rect x="575" y="0" width="565" height="175" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <text x="593" y="34" class="sans small-bold" fill="#1E3A8A">Security, Usability &amp; Legal (Sec. 5.2, 5.4, 5.7)</text>
+    <text x="593" y="64" class="sans tiny">
+      <tspan x="593" dy="0">• Secure password hashing &amp; server-side RBAC</tspan>
+      <tspan x="593" dy="26">• HTTPS, input validation &amp; CV/contact privacy</tspan>
+      <tspan x="593" dy="26">• Responsive 360–1440px UI &amp; keyboard nav</tspan>
+      <tspan x="593" dy="26">• Content reporting &amp; upload permissions</tspan>
+    </text>
+  </g>
+
+  <rect x="1140" y="2278" width="1140" height="186" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1162" y="2312" class="sans small-bold" fill="#0B253A">User Classes &amp; External Interfaces (SRS Sec. 2.3 &amp; 4)</text>
+  <text x="1162" y="2344" class="sans tiny">
+    <tspan x="1162" dy="0">• User Classes: Students, Club/Dept Administrators (Organizers), System Administrators, Visitors.</tspan>
+    <tspan x="1162" dy="26">• Software &amp; Comm Interfaces: Relational/Non-relational DB, Cloud Object Storage, Mail/Auth services,</tspan>
+    <tspan x="1162" dy="26">  HTTP/HTTPS transport across Chrome, Firefox, Safari, and Edge on Windows, macOS, Android &amp; iOS.</tspan>
+    <tspan x="1162" dy="26">• Constraints: Strict upload size limits; high availability during peak notice &amp; registration windows.</tspan>
+  </text>
+
+  <!-- ROW 1 RIGHT: UML USE CASE DIAGRAM (PLACEHOLDER) -->
+  <rect x="2340" y="1718" width="1200" height="775" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="2340" y="1718" width="1200" height="58" rx="12" fill="#0B253A"/>
+  <rect x="2340" y="1756" width="1200" height="20" fill="#0B253A"/>
+  <text x="2370" y="1757" class="sans" font-size="26" font-weight="800" fill="#FFFFFF">UML Use Case Diagram</text>
+  <text x="3514" y="1756" text-anchor="end" class="sans" font-size="17" fill="#FDE68A">Placeholder Slot</text>
+
+  <rect x="2372" y="1800" width="1136" height="666" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2" stroke-dasharray="10 7"/>
+  <rect x="2398" y="1822" width="668" height="40" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="2416" y="1849" class="sans ph-badge">PLACEHOLDER — UML USE CASE DIAGRAM NOT IN UPLOADED DOCS</text>
+
+  <!-- Structured Placeholder Diagram Preview showing SRS Actors & Scope -->
+  <text x="2400" y="1902" class="sans small-bold" fill="#78350F">Documented System Actors &amp; Use Case Scope (SRS Sec. 2.3 &amp; Proposal Sec. 1.1):</text>
+  <g transform="translate(2400, 1924)">
+    <!-- Actors Box -->
+    <rect x="0" y="0" width="290" height="390" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="145" y="34" text-anchor="middle" class="sans small-bold" fill="#0B253A">SRS Actors</text>
+    <rect x="24" y="54" width="242" height="48" rx="8" fill="#EFF6FF" stroke="#93C5FD"/><text x="145" y="84" text-anchor="middle" class="sans small">Public Visitor</text>
+    <rect x="24" y="116" width="242" height="48" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/><text x="145" y="146" text-anchor="middle" class="sans small">Student</text>
+    <rect x="24" y="178" width="242" height="48" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/><text x="145" y="208" text-anchor="middle" class="sans small">Organizer / Club Admin</text>
+    <rect x="24" y="240" width="242" height="48" rx="8" fill="#F1F5F9" stroke="#94A3B8"/><text x="145" y="270" text-anchor="middle" class="sans small">University / Dept Admin</text>
+    <rect x="24" y="302" width="242" height="48" rx="8" fill="#F1F5F9" stroke="#94A3B8"/><text x="145" y="332" text-anchor="middle" class="sans small">Super Admin</text>
+
+    <!-- System Boundary Placeholder -->
+    <rect x="330" y="0" width="750" height="390" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8" stroke-dasharray="7 5"/>
+    <text x="705" y="36" text-anchor="middle" class="sans small-bold" fill="#0B253A">Campus Hub System Boundary (Pending Formal UML Use Case Diagram)</text>
+
+    <ellipse cx="525" cy="100" rx="160" ry="34" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4 3"/>
+    <text x="525" y="106" text-anchor="middle" class="sans tiny">Account, Login &amp; RBAC Profile</text>
+
+    <ellipse cx="890" cy="100" rx="160" ry="34" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4 3"/>
+    <text x="890" y="106" text-anchor="middle" class="sans tiny">Publish &amp; Browse Notices / Events</text>
+
+    <ellipse cx="525" cy="195" rx="160" ry="34" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4 3"/>
+    <text x="525" y="201" text-anchor="middle" class="sans tiny">Clubs &amp; Lost-and-Found Posts</text>
+
+    <ellipse cx="890" cy="195" rx="160" ry="34" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4 3"/>
+    <text x="890" y="201" text-anchor="middle" class="sans tiny">Resources, Jobs &amp; Portfolio Maker</text>
+
+    <ellipse cx="525" cy="290" rx="160" ry="34" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4 3"/>
+    <text x="525" y="296" text-anchor="middle" class="sans tiny">Project Showcase &amp; Discussions</text>
+
+    <ellipse cx="890" cy="290" rx="160" ry="34" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="4 3"/>
+    <text x="890" y="296" text-anchor="middle" class="sans tiny">Digital Requests &amp; Admin Audit</text>
+
+    <text x="705" y="362" text-anchor="middle" class="sans ph-text" font-size="18">[ Insert Verified UML Use Case Diagram Upon Lab Completion ]</text>
+  </g>
+  <text x="2400" y="2366" class="sans tiny" fill="#78350F">
+    <tspan x="2400" dy="0">Transparency Notice: No UML Use Case diagram was provided in the uploaded lab reports. Use cases</tspan>
+    <tspan x="2400" dy="25">above reflect SRS Sec. 3.1–3.13 requirements only; «include» / «extend» associations remain pending.</tspan>
+  </text>
+
+  <!-- ROW 2 LEFT: SDLC TABLE -->
+  <rect x="1110" y="2518" width="1200" height="795" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="1110" y="2518" width="1200" height="58" rx="12" fill="#0B253A"/>
+  <rect x="1110" y="2556" width="1200" height="20" fill="#0B253A"/>
+  <text x="1140" y="2557" class="sans" font-size="26" font-weight="800" fill="#FFFFFF">SDLC Model Comparison (Table)</text>
+  <text x="2284" y="2556" text-anchor="end" class="sans" font-size="17" fill="#A7F3D0">Table_Create-Group5-.pdf</text>
+
+  <text x="1140" y="2608" class="sans small-bold" fill="#0B253A">Table 2: Comparison Matrix Based on Campus Hub Requirements</text>
+
+  <!-- SDLC Table (Exact data from Table_Create-Group5-.pdf) -->
+  <g transform="translate(1136, 2624)">
+    <rect x="0" y="0" width="1148" height="44" rx="6" fill="#0B253A"/>
+    <!-- Highlight Spiral Column Header -->
+    <rect x="782" y="0" width="112" height="44" fill="#0F6E4B"/>
+    <text x="12" y="28" class="sans" font-size="16" font-weight="700" fill="#FFF">Pri</text>
+    <text x="58" y="28" class="sans" font-size="16" font-weight="700" fill="#FFF">Campus Hub Criteria</text>
+    <text x="502" y="28" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#FFF">Water</text>
+    <text x="602" y="28" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#FFF">V-Shp</text>
+    <text x="712" y="28" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#FFF">Iterat</text>
+    <text x="838" y="28" text-anchor="middle" class="sans" font-size="16" font-weight="800" fill="#A7F3D0">Spiral</text>
+    <text x="955" y="28" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#FFF">Agile</text>
+    <text x="1078" y="28" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#FFF">Proto</text>
+
+    <!-- 8 Rows, each 44px high -->
+    <!-- R1 -->
+    <rect x="0" y="44" width="1148" height="44" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="44" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="72" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">5</text>
+    <text x="58" y="72" class="sans" font-size="16" fill="#1E293B">Clearly Defined Core Module Requirements</text>
+    <text x="502" y="72" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="602" y="72" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="712" y="72" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="838" y="72" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="955" y="72" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="1078" y="72" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+
+    <!-- R2 -->
+    <rect x="0" y="88" width="1148" height="44" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="88" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="116" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">6</text>
+    <text x="58" y="116" class="sans" font-size="16" fill="#1E293B">Student Account Security &amp; RBAC Verification</text>
+    <text x="502" y="116" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="116" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="712" y="116" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="838" y="116" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="116" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="1078" y="116" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+
+    <!-- R3 -->
+    <rect x="0" y="132" width="1148" height="44" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="132" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="160" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">6</text>
+    <text x="58" y="160" class="sans" font-size="16" fill="#1E293B">Risk Analysis (File Uploads, Privacy, Duplicates)</text>
+    <text x="502" y="160" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="160" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="712" y="160" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="838" y="160" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="160" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="1078" y="160" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+
+    <!-- R4 -->
+    <rect x="0" y="176" width="1148" height="44" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="176" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="204" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">5</text>
+    <text x="58" y="204" class="sans" font-size="16" fill="#1E293B">User Feedback (Portfolio, Dashboard, Lost &amp; Found)</text>
+    <text x="502" y="204" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="204" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="712" y="204" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="838" y="204" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="204" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="1078" y="204" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+
+    <!-- R5 -->
+    <rect x="0" y="220" width="1148" height="44" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="220" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="248" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">5</text>
+    <text x="58" y="248" class="sans" font-size="16" fill="#1E293B">Incremental Dev (Notices, Events, Clubs, Study)</text>
+    <text x="502" y="248" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="248" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="712" y="248" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="838" y="248" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="248" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="1078" y="248" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+
+    <!-- R6 -->
+    <rect x="0" y="264" width="1148" height="44" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="264" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="292" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">5</text>
+    <text x="58" y="292" class="sans" font-size="16" fill="#1E293B">DB, Cloud Storage &amp; Notification Integration Test</text>
+    <text x="502" y="292" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="292" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="712" y="292" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="838" y="292" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="292" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="1078" y="292" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+
+    <!-- R7 -->
+    <rect x="0" y="308" width="1148" height="44" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="308" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="336" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">5</text>
+    <text x="58" y="336" class="sans" font-size="16" fill="#1E293B">Reliable Event Reg. &amp; Service Request Validation</text>
+    <text x="502" y="336" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="336" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="712" y="336" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="838" y="336" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="336" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="1078" y="336" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+
+    <!-- R8 -->
+    <rect x="0" y="352" width="1148" height="44" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+    <rect x="782" y="352" width="112" height="44" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.8"/>
+    <text x="24" y="380" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0B253A">4</text>
+    <text x="58" y="380" class="sans" font-size="16" fill="#1E293B">Modular Development &amp; Future Expansion</text>
+    <text x="502" y="380" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="602" y="380" text-anchor="middle" class="sans" font-size="16" fill="#94A3B8">No</text>
+    <text x="712" y="380" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="838" y="380" text-anchor="middle" class="sans" font-size="16" fill="#065F46" font-weight="800">Yes</text>
+    <text x="955" y="380" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+    <text x="1078" y="380" text-anchor="middle" class="sans" font-size="16" fill="#0F6E4B" font-weight="700">Yes</text>
+
+    <!-- Total Score Row -->
+    <rect x="0" y="396" width="1148" height="48" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+    <rect x="782" y="396" width="112" height="48" fill="#0F6E4B"/>
+    <text x="230" y="427" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#0B253A">Total Score (Campus Hub Matrix)</text>
+    <text x="502" y="427" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#0B253A">5</text>
+    <text x="602" y="427" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#0B253A">21</text>
+    <text x="712" y="427" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#0B253A">30</text>
+    <text x="838" y="427" text-anchor="middle" class="mono" font-size="20" font-weight="800" fill="#FFFFFF">36 ★</text>
+    <text x="955" y="427" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#0B253A">30</text>
+    <text x="1078" y="427" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#0B253A">14</text>
+  </g>
+
+  <!-- Table 1 General Criteria Summary + 5 Incremental Phases -->
+  <rect x="1136" y="3088" width="1148" height="72" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="1156" y="3119" class="sans tiny" fill="#1E3A8A" font-weight="700">Table 1 (General Criteria Matrix): V-Shape: 32 | Spiral: 28 | Iterative: 15 | Agile: 15 | Prototype: 15 | Waterfall: 11</text>
+  <text x="1156" y="3145" class="sans tiny" fill="#1E40AF">Selection Outcome: Spiral leads Campus Hub requirements (36 pts) via risk analysis for uploads, privacy &amp; duplicate guards.</text>
+
+  <rect x="1136" y="3172" width="1148" height="118" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1156" y="3202" class="sans small-bold" fill="#0B253A">5 Planned Incremental Phases (Proposal Sec. 3.2):</text>
+  <text x="1156" y="3232" class="sans tiny">1. Foundation (DB pick, Auth/RBAC)  →  2. Core Campus (Notices, Events, Clubs, Lost/Found)  →  3. Student Dev</text>
+  <text x="1156" y="3260" class="sans tiny">(Resources, Jobs, Portfolios, Showcase)  →  4. Community &amp; Services (Forum, Requests, Search)  →  5. Verification &amp; Delivery</text>
+
+  <!-- ROW 2 RIGHT: UML SEQUENCE & COMMUNICATION DIAGRAM -->
+  <rect x="2340" y="2518" width="1200" height="795" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="2340" y="2518" width="1200" height="58" rx="12" fill="#0B253A"/>
+  <rect x="2340" y="2556" width="1200" height="20" fill="#0B253A"/>
+  <text x="2370" y="2557" class="sans" font-size="26" font-weight="800" fill="#FFFFFF">UML Sequence &amp; Communication Diagram</text>
+  <text x="3514" y="2556" text-anchor="end" class="sans" font-size="17" fill="#A7F3D0">Lab Report 04 (CSE 324)</text>
+
+  <!-- Vector Sequence Diagram Frame: Feature 2 Campus Event Registration (Lab Report 4 Sec. 4.3) -->
+  <rect x="2368" y="2594" width="1144" height="528" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <path d="M2368 2594 H2840 L2824 2630 H2368 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="2384" y="2619" class="sans" font-size="17" font-weight="700" fill="#0B253A">sd Campus Event Registration (Lab Report 4 · Sec. 4.3)</text>
+
+  <g transform="translate(2390, 2642)">
+    <!-- Lifelines -->
+    <!-- 1. Student Actor -->
+    <circle cx="72" cy="18" r="12" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2.2"/>
+    <line x1="72" y1="30" x2="72" y2="56" stroke="#0F6E4B" stroke-width="2.2"/>
+    <line x1="52" y1="40" x2="92" y2="40" stroke="#0F6E4B" stroke-width="2.2"/>
+    <line x1="72" y1="56" x2="55" y2="75" stroke="#0F6E4B" stroke-width="2.2"/>
+    <line x1="72" y1="56" x2="89" y2="75" stroke="#0F6E4B" stroke-width="2.2"/>
+    <text x="72" y="95" text-anchor="middle" class="sans diag-lbl">Student</text>
+    <line x1="72" y1="104" x2="72" y2="458" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <rect x="64" y="122" width="16" height="316" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+
+    <!-- 2. eventUI:EventUI -->
+    <rect x="255" y="24" width="180" height="44" rx="6" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+    <text x="345" y="52" text-anchor="middle" class="sans diag-lbl">eventUI:EventUI</text>
+    <line x1="345" y1="68" x2="345" y2="458" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <rect x="337" y="132" width="16" height="302" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+
+    <!-- 3. eventSvc:EventService -->
+    <rect x="545" y="24" width="220" height="44" rx="6" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
+    <text x="655" y="52" text-anchor="middle" class="sans diag-lbl">eventSvc:EventService</text>
+    <line x1="655" y1="68" x2="655" y2="458" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <rect x="647" y="168" width="16" height="48" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+    <rect x="647" y="284" width="16" height="122" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+
+    <!-- 4. db:Database -->
+    <rect x="885" y="24" width="165" height="44" rx="6" fill="#DCFCE7" stroke="#0F6E4B" stroke-width="1.8"/>
+    <text x="967" y="52" text-anchor="middle" class="sans diag-lbl">db:Database</text>
+    <line x1="967" y1="68" x2="967" y2="458" stroke="#64748B" stroke-width="1.6" stroke-dasharray="6 5"/>
+    <rect x="959" y="328" width="16" height="54" fill="#DCFCE7" stroke="#0F6E4B" stroke-width="1.5"/>
+
+    <!-- Sequence Messages (exact 1..9 from Lab Report 4 Sec. 4.3) -->
+    <!-- 1 -->
+    <line x1="80" y1="138" x2="337" y2="138" stroke="#0B253A" stroke-width="2" marker-end="url(#arrowDark)"/>
+    <text x="208" y="130" text-anchor="middle" class="sans diag-msg">1: browseEvents()</text>
+
+    <!-- 2 -->
+    <line x1="353" y1="174" x2="647" y2="174" stroke="#0B253A" stroke-width="2" marker-end="url(#arrowDark)"/>
+    <text x="500" y="166" text-anchor="middle" class="sans diag-msg">2: fetchActiveEvents()</text>
+
+    <!-- 3 -->
+    <line x1="647" y1="210" x2="353" y2="210" stroke="#334155" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowOpen)"/>
+    <text x="500" y="202" text-anchor="middle" class="sans diag-sub">3: returnEventList</text>
+
+    <!-- 3.1 -->
+    <line x1="337" y1="240" x2="80" y2="240" stroke="#334155" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowOpen)"/>
+    <text x="208" y="232" text-anchor="middle" class="sans diag-sub">3.1: displayEvents()</text>
+
+    <!-- 4 -->
+    <line x1="80" y1="274" x2="337" y2="274" stroke="#0B253A" stroke-width="2" marker-end="url(#arrowDark)"/>
+    <text x="208" y="266" text-anchor="middle" class="sans diag-msg">4: selectEventAndRegister(eventId)</text>
+
+    <!-- 5 -->
+    <line x1="353" y1="302" x2="647" y2="302" stroke="#0B253A" stroke-width="2" marker-end="url(#arrowDark)"/>
+    <text x="500" y="294" text-anchor="middle" class="sans diag-msg">5: checkCapacityAndDeadline(eventId)</text>
+
+    <!-- 6 -->
+    <line x1="663" y1="348" x2="959" y2="348" stroke="#0F6E4B" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="811" y="322" text-anchor="middle" class="sans diag-msg" fill="#065F46">6: [seatsAvailable &amp; beforeDeadline]</text>
+    <text x="811" y="340" text-anchor="middle" class="sans diag-sub" fill="#065F46">saveRegistration()</text>
+
+    <!-- 7 -->
+    <line x1="959" y1="376" x2="663" y2="376" stroke="#334155" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowOpen)"/>
+    <text x="811" y="368" text-anchor="middle" class="sans diag-sub">7: confirmRegistration()</text>
+
+    <!-- 8 -->
+    <line x1="647" y1="404" x2="353" y2="404" stroke="#334155" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowOpen)"/>
+    <text x="500" y="396" text-anchor="middle" class="sans diag-sub">8: registrationSuccess()</text>
+
+    <!-- 9 -->
+    <line x1="337" y1="432" x2="80" y2="432" stroke="#334155" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrowOpen)"/>
+    <text x="208" y="424" text-anchor="middle" class="sans diag-sub">9: showConfirmationMessage()</text>
+  </g>
+
+  <!-- Additional 4 Lab Report 4 Sequence Diagrams + Communication Placeholder -->
+  <rect x="2368" y="3134" width="665" height="156" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.3"/>
+  <text x="2388" y="3164" class="sans small-bold" fill="#1E3A8A">Other Verified Sequence Models (Lab Report 4):</text>
+  <text x="2388" y="3192" class="sans tiny">
+    <tspan x="2388" dy="0">• F1 Auth &amp; Login: ui:WebUI → authCtrl → db [validCredentials]</tspan>
+    <tspan x="2388" dy="25">• F3 Club Membership: clubUI → clubCtrl → ClubAdmin → db [notApplied]</tspan>
+    <tspan x="2388" dy="25">• F4 Lost &amp; Found: lfSvc → CloudStorage → db [validFile]</tspan>
+    <tspan x="2388" dy="25">• F5 Project Showcase: projUI → projSvc → db [validData]</tspan>
+  </text>
+
+  <rect x="3048" y="3134" width="464" height="156" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <text x="3280" y="3172" text-anchor="middle" class="sans ph-badge" font-size="15.5">COMMUNICATION DIAGRAM</text>
+  <text x="3280" y="3204" text-anchor="middle" class="sans ph-text" font-size="17">PLACEHOLDER</text>
+  <text x="3280" y="3234" text-anchor="middle" class="sans tiny" fill="#78350F">UML Communication Diagram</text>
+  <text x="3280" y="3258" text-anchor="middle" class="sans tiny" fill="#78350F">not included in uploaded docs</text>
+
+  <!-- ROW 3 LEFT: DFD (DATA FLOW DIAGRAMS) -->
+  <rect x="1110" y="3338" width="1200" height="802" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="1110" y="3338" width="1200" height="58" rx="12" fill="#0B253A"/>
+  <rect x="1110" y="3376" width="1200" height="20" fill="#0B253A"/>
+  <text x="1140" y="3377" class="sans" font-size="26" font-weight="800" fill="#FFFFFF">DFD — Data Flow Diagrams (L0 · L1 · L2)</text>
+  <text x="2284" y="3376" text-anchor="end" class="sans" font-size="17" fill="#A7F3D0">Lab Report 02 (CSE 324)</text>
+
+  <!-- Level 0 Context Diagram (Top Strip) -->
+  <rect x="1138" y="3410" width="1144" height="172" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1158" y="3438" class="sans small-bold" fill="#0F6E4B">Level 0 DFD — Context Diagram (Lab Report 2, Fig. 2)</text>
+
+  <g transform="translate(1190, 3454)">
+    <ellipse cx="180" cy="60" rx="145" ry="40" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2.2"/>
+    <text x="180" y="54" text-anchor="middle" class="sans diag-lbl" fill="#065F46">0 · Campus Hub</text>
+    <text x="180" y="76" text-anchor="middle" class="sans diag-sub" fill="#065F46">System</text>
+
+    <rect x="740" y="26" width="245" height="68" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.2"/>
+    <text x="862" y="54" text-anchor="middle" class="sans diag-lbl" fill="#1E3A8A">Student / User</text>
+    <text x="862" y="76" text-anchor="middle" class="sans diag-sub">(Organizers / Admins)</text>
+
+    <!-- Flows -->
+    <path d="M862 26 V10 H180 V18" fill="none" stroke="#0B253A" stroke-width="2" marker-end="url(#arrowDark)"/>
+    <rect x="395" y="-2" width="250" height="22" rx="4" fill="#F8FAFC"/>
+    <text x="520" y="14" text-anchor="middle" class="sans diag-sub" fill="#0B253A">Service &amp; Resource Requests</text>
+
+    <line x1="740" y1="60" x2="328" y2="60" stroke="#0B253A" stroke-width="2" marker-end="url(#arrowDark)"/>
+    <text x="534" y="52" text-anchor="middle" class="sans diag-sub" fill="#0B253A">Student Info &amp; Queries</text>
+
+    <path d="M180 100 V114 H862 V96" fill="none" stroke="#0F6E4B" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <rect x="355" y="102" width="330" height="22" rx="4" fill="#F8FAFC"/>
+    <text x="520" y="118" text-anchor="middle" class="sans diag-sub" fill="#065F46">Approved Notices, Events &amp; Resources</text>
+  </g>
+
+  <!-- Level 1 System Decomposition (Middle Panel) -->
+  <rect x="1138" y="3594" width="1144" height="390" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="1158" y="3624" class="sans small-bold" fill="#0B253A">Level 1 DFD — Core Process Decomposition &amp; Data Stores (Lab Report 2, Sec. 4.2)</text>
+
+  <g transform="translate(1158, 3640)">
+    <!-- External Entity Center -->
+    <rect x="0" y="105" width="185" height="110" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2.2"/>
+    <text x="92" y="148" text-anchor="middle" class="sans diag-lbl" fill="#1E3A8A">Campus Users</text>
+    <text x="92" y="172" text-anchor="middle" class="sans diag-sub">Students / Organizers</text>
+    <text x="92" y="194" text-anchor="middle" class="sans diag-sub">Admins / Visitors</text>
+
+    <!-- 4 Processes -->
+    <rect x="295" y="0" width="385" height="68" rx="34" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2"/>
+    <text x="487" y="29" text-anchor="middle" class="sans diag-lbl" fill="#065F46">1.1 Auth &amp; Role Management</text>
+    <text x="487" y="51" text-anchor="middle" class="sans diag-sub">Credentials &amp; RBAC Checks</text>
+
+    <rect x="295" y="84" width="385" height="68" rx="34" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2"/>
+    <text x="487" y="113" text-anchor="middle" class="sans diag-lbl" fill="#065F46">1.2 Notice, Event &amp; Club Mgmt</text>
+    <text x="487" y="135" text-anchor="middle" class="sans diag-sub">Approval, Publishing &amp; Event RSVP</text>
+
+    <rect x="295" y="168" width="385" height="68" rx="34" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2"/>
+    <text x="487" y="197" text-anchor="middle" class="sans diag-lbl" fill="#065F46">1.3 Academic, Career &amp; Portfolio</text>
+    <text x="487" y="219" text-anchor="middle" class="sans diag-sub">Resources, Jobs &amp; Project Showcase</text>
+
+    <rect x="295" y="252" width="385" height="68" rx="34" fill="#ECFDF5" stroke="#0F6E4B" stroke-width="2"/>
+    <text x="487" y="281" text-anchor="middle" class="sans diag-lbl" fill="#065F46">1.4 Community &amp; Service Tracking</text>
+    <text x="487" y="303" text-anchor="middle" class="sans diag-sub">Lost/Found, Forum &amp; Service Requests</text>
+
+    <!-- Data Stores D1-D5 (Open-ended DFD store style) -->
+    <!-- D1 -->
+    <line x1="780" y1="8" x2="1096" y2="8" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="58" x2="1096" y2="58" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="8" x2="780" y2="58" stroke="#0B253A" stroke-width="2"/>
+    <text x="796" y="39" class="mono diag-lbl">D1 | User Database</text>
+
+    <!-- D2 -->
+    <line x1="780" y1="92" x2="1096" y2="92" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="142" x2="1096" y2="142" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="92" x2="780" y2="142" stroke="#0B253A" stroke-width="2"/>
+    <text x="796" y="123" class="mono diag-lbl">D2 | Campus Activity DB</text>
+
+    <!-- D3 & D4 -->
+    <line x1="780" y1="176" x2="1096" y2="176" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="226" x2="1096" y2="226" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="176" x2="780" y2="226" stroke="#0B253A" stroke-width="2"/>
+    <text x="796" y="207" class="mono diag-lbl">D3/D4 | Resource DB &amp; Storage</text>
+
+    <!-- D5 -->
+    <line x1="780" y1="260" x2="1096" y2="260" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="310" x2="1096" y2="310" stroke="#0B253A" stroke-width="2"/>
+    <line x1="780" y1="260" x2="780" y2="310" stroke="#0B253A" stroke-width="2"/>
+    <text x="796" y="291" class="mono diag-lbl">D5 | Service &amp; Community DB</text>
+
+    <!-- Connectors -->
+    <line x1="185" y1="120" x2="295" y2="34" stroke="#0B253A" stroke-width="1.8" marker-end="url(#arrowDark)"/>
+    <line x1="185" y1="142" x2="295" y2="118" stroke="#0B253A" stroke-width="1.8" marker-end="url(#arrowDark)"/>
+    <line x1="185" y1="172" x2="295" y2="202" stroke="#0B253A" stroke-width="1.8" marker-end="url(#arrowDark)"/>
+    <line x1="185" y1="196" x2="295" y2="286" stroke="#0B253A" stroke-width="1.8" marker-end="url(#arrowDark)"/>
+
+    <line x1="680" y1="34" x2="778" y2="34" stroke="#0F6E4B" stroke-width="2" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
+    <line x1="680" y1="118" x2="778" y2="118" stroke="#0F6E4B" stroke-width="2" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
+    <line x1="680" y1="202" x2="778" y2="202" stroke="#0F6E4B" stroke-width="2" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
+    <line x1="680" y1="286" x2="778" y2="286" stroke="#0F6E4B" stroke-width="2" marker-end="url(#arrowGreen)" marker-start="url(#arrowGreen)"/>
+  </g>
+
+  <!-- Level 2 Expansion Strip (Sec. 4.3) -->
+  <rect x="1138" y="3998" width="1144" height="122" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.4"/>
+  <text x="1158" y="4028" class="sans small-bold" fill="#065F46">Level 2 DFD — Process 1.2 Decomposition (Lab Report 2, Sec. 4.3)</text>
+  <text x="1158" y="4060" class="sans tiny" fill="#064E3B">
+    <tspan x="1158" dy="0">[1.2.1] Submit Notice/Event Draft  →  [1.2.2] Admin Verification &amp; Approval  →  [1.2.3] Publish to D2 &amp; Notify</tspan>
+    <tspan x="1158" dy="26">→  [1.2.4] Event Registration Handling (Validates Capacity &amp; Updates Participant Lists in D2 Campus Activity DB)</tspan>
+  </text>
+
+  <!-- ROW 3 RIGHT: UML CLASS DIAGRAM (PLACEHOLDER) -->
+  <rect x="2340" y="3338" width="1200" height="802" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="2340" y="3338" width="1200" height="58" rx="12" fill="#0B253A"/>
+  <rect x="2340" y="3376" width="1200" height="20" fill="#0B253A"/>
+  <text x="2370" y="3377" class="sans" font-size="26" font-weight="800" fill="#FFFFFF">UML Class Diagram</text>
+  <text x="3514" y="3376" text-anchor="end" class="sans" font-size="17" fill="#FDE68A">Placeholder Slot</text>
+
+  <rect x="2372" y="3416" width="1136" height="698" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2" stroke-dasharray="10 7"/>
+  <rect x="2398" y="3440" width="648" height="40" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="2416" y="3467" class="sans ph-badge">PLACEHOLDER — UML CLASS DIAGRAM NOT IN UPLOADED DOCS</text>
+
+  <text x="2400" y="3522" class="sans small-bold" fill="#78350F">Candidate Domain Entities from Proposal &amp; SRS (Physical Schema Pending DB Selection):</text>
+
+  <!-- Candidate Class Skeleton Placeholders -->
+  <g transform="translate(2400, 3548)">
+    <!-- Box 1 -->
+    <rect x="0" y="0" width="340" height="175" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <rect x="0" y="0" width="340" height="40" rx="6" fill="#FEF3C7"/>
+    <text x="170" y="27" text-anchor="middle" class="sans small-bold" fill="#78350F">User &amp; Role (D1)</text>
+    <text x="16" y="70" class="sans tiny">• Student / Organizer / Admin</text>
+    <text x="16" y="98" class="sans tiny">• Super Admin / Visitor</text>
+    <text x="16" y="126" class="sans tiny">• Auth &amp; RBAC verification</text>
+    <text x="16" y="154" class="mono tiny" fill="#92400E">[attributes/methods TBD]</text>
+
+    <!-- Box 2 -->
+    <rect x="370" y="0" width="340" height="175" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <rect x="370" y="0" width="340" height="40" rx="6" fill="#FEF3C7"/>
+    <text x="540" y="27" text-anchor="middle" class="sans small-bold" fill="#78350F">Notice, Event &amp; Club (D2)</text>
+    <text x="386" y="70" class="sans tiny">• UniversityNotice &amp; Approval</text>
+    <text x="386" y="98" class="sans tiny">• CampusEvent &amp; Registration</text>
+    <text x="386" y="126" class="sans tiny">• Club &amp; MembershipRequest</text>
+    <text x="386" y="154" class="mono tiny" fill="#92400E">[attributes/methods TBD]</text>
+
+    <!-- Box 3 -->
+    <rect x="740" y="0" width="340" height="175" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <rect x="740" y="0" width="340" height="40" rx="6" fill="#FEF3C7"/>
+    <text x="910" y="27" text-anchor="middle" class="sans small-bold" fill="#78350F">Resources &amp; Career (D3/D4)</text>
+    <text x="756" y="70" class="sans tiny">• StudyResource &amp; CloudFile</text>
+    <text x="756" y="98" class="sans tiny">• JobInternshipListing</text>
+    <text x="756" y="126" class="sans tiny">• Portfolio &amp; ProjectShowcase</text>
+    <text x="756" y="154" class="mono tiny" fill="#92400E">[attributes/methods TBD]</text>
+
+    <!-- Box 4 -->
+    <rect x="0" y="200" width="525" height="150" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <rect x="0" y="200" width="525" height="40" rx="6" fill="#FEF3C7"/>
+    <text x="262" y="227" text-anchor="middle" class="sans small-bold" fill="#78350F">Community &amp; Service Request (D5)</text>
+    <text x="18" y="270" class="sans tiny">• LostFoundPost, DiscussionPost, Comment &amp; Report</text>
+    <text x="18" y="298" class="sans tiny">• DigitalServiceRequest (status &amp; reference ID), AuditLog</text>
+    <text x="18" y="328" class="mono tiny" fill="#92400E">[multiplicity &amp; foreign keys pending DB choice]</text>
+
+    <!-- Box 5: DB Decision Note -->
+    <rect x="555" y="200" width="525" height="150" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="578" y="236" class="sans small-bold" fill="#0B253A">Database &amp; Design Note (Proposal Sec. 4.1)</text>
+    <text x="578" y="268" class="sans tiny">
+      <tspan x="578" dy="0">The SRS lists PostgreSQL or MongoDB as candidate</tspan>
+      <tspan x="578" dy="25">databases. The team will finalize one DB and complete</tspan>
+      <tspan x="578" dy="25">the physical schema &amp; UML Class Diagram in Design.</tspan>
+    </text>
+
+    <text x="540" y="408" text-anchor="middle" class="sans ph-text" font-size="19">[ Insert Complete UML Class Diagram Upon Schema Finalization ]</text>
+  </g>
+
+  <text x="2400" y="4050" class="sans tiny" fill="#78350F">
+    <tspan x="2400" dy="0">Transparency Notice: No UML Class diagram was included in the uploaded documents. Entity names</tspan>
+    <tspan x="2400" dy="25">above reflect SRS Sec. 3 &amp; DFD D1–D5 stores without inventing unverified class signatures.</tspan>
+  </text>
+
+  <!-- ==================== BOTTOM SECTION: 3 COLUMNS ==================== -->
+  <!-- 1. SOCIAL IMPACT -->
+  <rect x="60" y="4165" width="1140" height="575" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="60" y="4165" width="1140" height="10" rx="4" fill="#0F6E4B"/>
+  <text x="94" y="4218" class="sans card-title">Social Impact</text>
+  <text x="1168" y="4216" text-anchor="end" class="sans tiny" fill="#0F6E4B" font-weight="700">Proposal Ch. 5</text>
+  <line x1="94" y1="4236" x2="1166" y2="4236" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="94" y="4274" class="sans small">
+    <tspan x="94" dy="0">• Improved Information Access: Centralizes notices, events, clubs &amp; study files.</tspan>
+    <tspan x="94" dy="32">• Greater Student Participation: Simplifies event registration &amp; club discovery.</tspan>
+    <tspan x="94" dy="32">• Learning &amp; Career Growth: Course-wise materials, job boards, portfolios &amp; demos.</tspan>
+    <tspan x="94" dy="32">• Community Support: Structured lost-and-found reporting &amp; item recovery.</tspan>
+    <tspan x="94" dy="32">• Organized Campus Services: Trackable non-financial requests by reference ID.</tspan>
+    <tspan x="94" dy="32">• Responsible Digital Citizenship: RBAC, content reporting &amp; moderation.</tspan>
+  </text>
+
+  <rect x="94" y="4478" width="1072" height="230" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="116" y="4514" class="sans small-bold" fill="#0B253A">Ethical Boundaries &amp; Limitations (Proposal Ch. 5)</text>
+  <text x="116" y="4546" class="sans tiny">
+    <tspan x="116" dy="0">• User-generated posts may require moderation; official notices stay restricted to</tspan>
+    <tspan x="116" dy="26">  authorized university administrators.</tspan>
+    <tspan x="116" dy="28">• Private student data, CVs, and contact details are not exposed publicly by default.</tspan>
+    <tspan x="116" dy="28">• Prototype does NOT process tuition payments, make academic decisions, modify</tspan>
+    <tspan x="116" dy="26">  official university records, or guarantee job placement.</tspan>
+  </text>
+
+  <!-- 2. CONCLUSION -->
+  <rect x="1230" y="4165" width="1140" height="575" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="1230" y="4165" width="1140" height="10" rx="4" fill="#0B253A"/>
+  <text x="1264" y="4218" class="sans card-title">Conclusion</text>
+  <text x="2338" y="4216" text-anchor="end" class="sans tiny" fill="#0B253A" font-weight="700">Proposal Ch. 6 &amp; Lab Reports</text>
+  <line x1="1264" y1="4236" x2="2336" y2="4236" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="1264" y="4276" class="sans body">
+    <tspan x="1264" dy="0">Campus Hub proposes an integrated, role-based web platform to unify</tspan>
+    <tspan x="1264" dy="32">university announcements, campus events, clubs, learning and career</tspan>
+    <tspan x="1264" dy="32">resources, community discussions, and selected non-financial services</tspan>
+    <tspan x="1264" dy="32">within a single responsive interface.</tspan>
+  </text>
+
+  <text x="1264" y="4424" class="sans body">
+    <tspan x="1264" dy="0">Grounded in a formal SRS, Spiral SDLC risk evaluation (36/44), multi-</tspan>
+    <tspan x="1264" dy="32">level DFDs (L0–L2), and UML Sequence Diagrams, the prototype is</tspan>
+    <tspan x="1264" dy="32">technically, operationally, and financially feasible using standard web</tspan>
+    <tspan x="1264" dy="32">technologies (React, Tailwind CSS, Node.js/Express, PostgreSQL/MongoDB).</tspan>
+  </text>
+
+  <rect x="1264" y="4566" width="1072" height="142" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.5"/>
+  <text x="1286" y="4602" class="sans small-bold" fill="#065F46">Key Success Factors &amp; Next Steps</text>
+  <text x="1286" y="4634" class="sans tiny" fill="#064E3B">
+    <tspan x="1286" dy="0">Successful delivery depends on scope control, selecting one database, enforcing</tspan>
+    <tspan x="1286" dy="26">server-side RBAC, validating uploads, and completing pending UML/UI deliverables.</tspan>
+  </text>
+
+  <!-- 3. REFERENCES (IEEE FORMAT) -->
+  <rect x="2400" y="4165" width="1140" height="575" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" filter="url(#cardShadow)"/>
+  <rect x="2400" y="4165" width="1140" height="10" rx="4" fill="#0F6E4B"/>
+  <text x="2434" y="4218" class="sans card-title">References (IEEE Format)</text>
+  <text x="3508" y="4216" text-anchor="end" class="sans tiny" fill="#0F6E4B" font-weight="700">Proposal Ch. 7</text>
+  <line x1="2434" y1="4236" x2="3506" y2="4236" stroke="#E2E8F0" stroke-width="2"/>
+
+  <text x="2434" y="4274" class="sans ref-text">
+    <tspan x="2434" dy="0" font-weight="700">[1]</tspan><tspan> ISO/IEC/IEEE, </tspan><tspan font-style="italic">ISO/IEC/IEEE 29148:2018 – Systems and software engineering –</tspan>
+    <tspan x="2468" dy="25" font-style="italic">Life cycle processes – Requirements engineering.</tspan><tspan> Available: https://www.iso.org/</tspan>
+    <tspan x="2468" dy="25">standard/72089.html. Accessed 28 October 2026.</tspan>
+
+    <tspan x="2434" dy="38" font-weight="700">[2]</tspan><tspan> OWASP Foundation, </tspan><tspan font-style="italic">Password Storage Cheat Sheet.</tspan><tspan> Available: https://</tspan>
+    <tspan x="2468" dy="25">cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html.</tspan>
+    <tspan x="2468" dy="25">Accessed 28 October 2026.</tspan>
+
+    <tspan x="2434" dy="38" font-weight="700">[3]</tspan><tspan> OWASP Foundation, </tspan><tspan font-style="italic">Authentication Cheat Sheet.</tspan><tspan> Available: https://cheatsheetseries.</tspan>
+    <tspan x="2468" dy="25">owasp.org/cheatsheets/Authentication_Cheat_Sheet.html. Accessed 28 Oct. 2026.</tspan>
+
+    <tspan x="2434" dy="38" font-weight="700">[4]</tspan><tspan> OWASP Foundation, </tspan><tspan font-style="italic">File Upload Cheat Sheet.</tspan><tspan> Available: https://cheatsheetseries.</tspan>
+    <tspan x="2468" dy="25">owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html. Accessed 28 October 2026.</tspan>
+
+    <tspan x="2434" dy="38" font-weight="700">[5]</tspan><tspan> Dept. of CSE, Green University of Bangladesh, </tspan><tspan font-style="italic">Campus Hub – Software</tspan>
+    <tspan x="2468" dy="25" font-style="italic">Requirements Specification,</tspan><tspan> Integrated Design Project I (CSE 324), Lab No. 04:</tspan>
+    <tspan x="2468" dy="25">Requirement Specification, Fall 2026.</tspan>
+  </text>
+</svg>
